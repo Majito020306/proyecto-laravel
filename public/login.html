@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión | Mini Catálogo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 flex items-center justify-center min-h-screen">
+
+    <section id="auth-section" class="max-w-md w-full bg-white p-8 rounded-xl shadow-2xl border border-gray-200">
+        <h1 class="text-3xl font-bold mb-8 text-center text-blue-800">🛒 Mini Catálogo</h1>
+        <h2 class="text-xl font-semibold mb-6 text-center text-gray-700">Iniciar Sesión</h2>
+        
+        <form id="login-form" class="space-y-6">
+            <input type="email" id="login-email" placeholder="Email (ej. admin@mail.com)" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+            <input type="password" id="login-password" placeholder="Contraseña (ej. password)" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+            <button type="submit" class="w-full bg-blue-600 text-white p-3 rounded-lg hover:bg-blue-700 font-bold transition duration-150 shadow-md">
+                Entrar
+            </button>
+        </form>
+        <p class="mt-6 text-center text-sm">
+            ¿No tienes cuenta? <a href="register.html" class="text-blue-600 hover:underline font-medium">Regístrate</a>
+        </p>
+        <p id="auth-message" class="mt-4 text-center text-sm text-red-500"></p>
+    </section>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>
